@@ -1,25 +1,31 @@
 # PocketLab
 
-### Intelligent Embedded Hardware Diagnostic Platform
+Intelligent Embedded Hardware Diagnostic Platform
 
-PocketLab is a modular embedded systems project designed to test supported microcontroller boards, identify communication failures and perform basic hardware diagnostics.
+PocketLab is a modular diagnostic platform for testing supported
+embedded development boards, identifying communication and basic
+electrical failures, and generating diagnostic reports.
 
-## Planned Features
+## Initial Scope
+
 - UART communication testing
-- I²C device detection
+- I2C device detection and validation
 - GPIO testing
 - Basic voltage and current monitoring
-- Diagnostic reporting
-
-## Technology Stack
-- ESP32-S3
-- Embedded C
-- FreeRTOS
-- Python
-- KiCad
+- Diagnostic error classification
+- Desktop-based reporting
 
 ## Project Status
-Currently in the System Engineering Phase.
 
-## Developer
-Parth Goyal
+Phase 1 — System Engineering (in progress)
+
+## Documentation
+
+- [Project Charter](docs/00-project-charter.md)
+
+## Repository Structure
+
+- `docs/` — requirements, architecture and design decisions
+- `firmware/` — embedded firmware
+- `hardware/` — schematics and PCB design
+- `tests/` — test plans and results
