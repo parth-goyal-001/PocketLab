@@ -1,6 +1,6 @@
 # ADR-0001: Hybrid Operating Architecture
 
-**Status:** Proposed
+**Status:** Accepted
 **Date:** 2026-12-23
 
 ## Context
@@ -40,12 +40,23 @@ diagnostics with reports on a PC.
 
 ## Decision
 
-Proposed: Option C, Hybrid architecture.
+Accepted: Option C, Hybrid architecture,
+implemented PC-first.
 
-This decision is not approved yet. Approval depends on:
-1. Verifying the available ESP32 board variant
-2. Costing the display, input and battery hardware
-3. Confirming the firmware can stay modular
+- All test logic and reporting will be built and
+  verified on PC over serial first
+- Standalone display and input will be simulated
+  on PC during development
+- Display, encoder and battery hardware will be
+  purchased only before demonstration,
+  at least one week in advance for integration
+
+## Verification done
+
+- Controller board verified: classic ESP32,
+  38 pin DevKit, 4MB flash
+- Standalone hardware cost estimated at
+  Rs 500 to 700 and deferred
 
 ## Consequences
 
