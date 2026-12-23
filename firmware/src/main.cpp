@@ -6,26 +6,28 @@
 
 DHT dht(DHT_PIN, DHT_TYPE);
 
-void setup() {
+void setup()
+{
   Serial.begin(115200);
   dht.begin();
   Serial.println("DHT11 test shuru");
 }
 
-void loop() {
+void loop()
+{
   delay(2000);
 
   float humidity = dht.readHumidity();
   float temperature = dht.readTemperature();
 
-  if (isnan(humidity) || isnan(temperature)) {
-    Serial.println("Reading nahi mili, taar check karo");
+  if (isnan(humidity) || isnan(temperature))
+  {
+    Serial.println("ERR,DHT");
     return;
   }
 
-  Serial.print("Temperature: ");
+  Serial.print("DATA,");
   Serial.print(temperature);
-  Serial.print(" C   Humidity: ");
-  Serial.print(humidity);
-  Serial.println(" %");
+  Serial.print(",");
+  Serial.println(humidity);
 }
