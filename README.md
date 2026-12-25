@@ -62,7 +62,7 @@ person silently listening to a conversation.
 |---|---|
 | No communication at all | Your code is not reaching the sensor. Check your pins in code. |
 | Board is calling, sensor not replying (NACK) | Sensor is not responding. Check SDA/SCL wiring and power. |
-| Communication is correct, data is correct | Hardware is fine. The bug is in your code logic. |
+| Communication is correct, data is incorrect | Hardware is fine. The bug is in your code logic. |
 | Data line stuck LOW | Sensor has hung. Restart your board. |
 | Wrong device address found | A different sensor is connected than the one you selected. |
 
